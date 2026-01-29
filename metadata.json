@@ -1,0 +1,8 @@
+{
+  "name": "BandSync Pro V3 by Google AI Studio",
+  "description": "A comprehensive band management and scheduling application with multi-member collaboration, finance tracking, repertoire management, and smart integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
